@@ -1,0 +1,12 @@
+<nav *ngIf="isLoggedIn" class="header-container">
+  <div class="logo" (click)="navigateTo('/tasks')">MyTaskApp</div>
+
+  <div class="nav-links">
+    <button pButton type="button" label="Tasks" class="p-button-text" (click)="navigateTo('/tasks')"></button>
+    <button *ngIf="isAdmin" pButton type="button" label="Users" class="p-button-text" (click)="navigateTo('/users')"></button>
+  </div>
+
+  <div class="logout">
+    <button pButton type="button" label="Logout" icon="pi pi-sign-out" class="p-button-danger" (click)="logout()"></button>
+  </div>
+</nav>

@@ -1,0 +1,136 @@
+.task-page {
+  padding: 2rem;
+  background-color: #f5f7fa;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+
+  .page-heading {
+    font-size: 2rem;
+    font-weight: 600;
+    color: #333;
+    text-align: center;
+    margin-bottom: 2rem;
+  }
+
+  .add-button-wrapper {
+    display: flex;
+    justify-content: flex-end;
+    margin-bottom: 1rem;
+  }
+
+  .table-wrapper {
+    max-width: 100%;
+    margin: 0 auto;
+    background: #fff;
+    padding: 1rem;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    overflow-x: auto;
+
+    .action-buttons {
+      display: flex;
+      gap: 0.5rem;
+    }
+
+    p-table {
+      width: 100%;
+      min-width: 800px;
+
+      ::ng-deep .p-datatable-scrollable-body {
+        max-height: 500px;
+        overflow-y: auto;
+      }
+    }
+  }
+  
+
+
+  /* Unified styled select for table and form */
+  .styled-select {
+    width: 100%;
+    padding: 0.45rem 1.5rem 0.45rem 0.6rem;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    background-color: #fff;
+    font-size: 0.95rem;
+    cursor: pointer;
+    appearance: none;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    background-image: url("data:image/svg+xml;utf8,<svg fill='%23666' height='20' viewBox='0 0 24 24' width='20' xmlns='http://www.w3.org/2000/svg'><path d='M7 10l5 5 5-5z'/></svg>");
+    background-repeat: no-repeat;
+    background-position: right 0.6rem center;
+    background-size: 16px;
+    transition: border 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+
+    &:focus {
+      outline: none;
+      border-color: #3f51b5;
+      box-shadow: 0 0 4px rgba(63, 81, 181, 0.4);
+    }
+
+    option {
+      padding: 0.5rem;
+    }
+  }
+
+  button.p-button {
+    border-radius: 50px;
+    font-weight: 500;
+    transition: all 0.2s ease-in-out;
+  }
+
+  button.p-button-success {
+    background-color: #4caf50;
+    border-color: #4caf50;
+    &:hover {
+      background-color: #43a047;
+      border-color: #43a047;
+    }
+  }
+
+  button.p-button-danger {
+    background-color: #f44336;
+    border-color: #f44336;
+    &:hover {
+      background-color: #e53935;
+      border-color: #e53935;
+    }
+  }
+
+  /* Dialog form styling */
+ .task-form {
+  .p-field {
+    margin-bottom: 1rem;
+
+    label .required {
+      color: red;
+      margin-left: 0.2rem;
+    }
+  }
+
+  input[pInputText],
+  select.styled-select {
+    width: 100%;
+    padding: 0.5rem;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    font-size: 0.95rem;
+    box-sizing: border-box;
+  }
+
+  .p-error {
+    color: red;
+    font-size: 0.8rem;
+    margin-top: 0.2rem;
+    display: block;
+  }
+
+  .dialog-footer {
+    display: flex;
+    justify-content: flex-end;
+    gap: 0.5rem;
+    margin-top: 1rem;
+  }
+}
+
+}
